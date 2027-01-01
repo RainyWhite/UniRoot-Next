@@ -1,0 +1,4 @@
+=== defex-test run ===
+id=uid=0(root) gid=0(root) groups=0(root) context=u:r:toolbox:s0 ctx=u:r:toolbox:s0 real=/data/data/com.example.universalsystemporter/ksud-next-real
+DIRECT_EXEC rc=0
+RESULT: DIRECT_EXEC_OK (DEFEX did NOT block /data exec)
