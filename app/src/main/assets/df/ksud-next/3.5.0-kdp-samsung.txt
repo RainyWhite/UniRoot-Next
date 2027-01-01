@@ -1,0 +1,1 @@
+Official KernelSU-Next v3.5.0 (33808, uapi 7) + android14-6.1 Samsung KDP/RKP/DEFEX module (genuine v3.5.0 rebase, not a version-patched older base) injected offline into the official ksud, same DEFLATE-slot method as DfKsudUpdater. android14-6.1 only (S24+ / GKI 6.1); the other seven KMIs keep the official stock module.
