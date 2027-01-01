@@ -36,7 +36,7 @@ object KsudNextProfiles {
     private const val PREF_KEY = "ksud_next_profile"
     private const val MODE = Context.MODE_PRIVATE
     /** Bumped whenever bundled Samsung KDP/DEFEX .kos or ksud late-load patches change. */
-    const val KO_PATCH_REV = "v5.3.0-next350-samsung-6.1"
+    const val KO_PATCH_REV = "v5.3.1-next350-samsung-6.6"
 
     /** Dossier des profils dynamiques (téléchargés par DfKsudUpdater). */
     fun dynamicDir(context: Context): File =
